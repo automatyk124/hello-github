@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="description" content="myFord - Serwisowy notatnik dla Forda Focusa MK2">
+    <meta name="theme-color" content="#0066cc">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="myFord">
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="data:application/manifest+json,%7B%22name%22:%22myFord%20-%20Serwisowy%20Notatnik%22,%22short_name%22:%22myFord%22,%22description%22:%22Serwisowy%20notatnik%20dla%20Forda%20Focusa%20MK2%22,%22start_url%22:%22./%22,%22scope%22:%22./%22,%22display%22:%22standalone%22,%22orientation%22:%22portrait-primary%22,%22theme_color%22:%22%230066cc%22,%22background_color%22:%22%23ffffff%22,%22icons%22:%5B%7B%22src%22:%22data:image/svg+xml,%253Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20192%20192%27%253E%253Crect%20width=%27192%27%20height=%27192%27%20fill=%27%23%250066cc%27%20rx=%2740%27/%253E%253Cg%20transform=%27translate(50,%2060)%27%253E%253Cpath%20d=%27M%2010%2050%20L%2025%2030%20L%2080%2030%20L%2095%2050%20Z%27%20fill=%27%23ffffff%27%20stroke=%27%23%250052a3%27%20stroke-width=%272%27/%253E%253Cellipse%20cx=%2755%27%20cy=%2728%27%20rx=%2730%27%20ry=%2712%27%20fill=%27%23f0f0f0%27%20stroke=%27%23%250052a3%27%20stroke-width=%271.5%27/%253E%253Cpolygon%20points=%2730,35%2040,32%2045,45%27%20fill=%27%2387CEEB%27%20opacity=%270.7%27/%253E%253Cpolygon%20points=%2770,35%2080,32%2785,45%27%20fill=%27%2387CEEB%27%20opacity=%270.5%27/%253E%253Ccircle%20cx=%2725%27%20cy=%2752%27%20r=%278%27%20fill=%27%23333%27/%253E%253Ccircle%20cx=%2725%27%20cy=%2752%27%20r=%275%27%20fill=%27%23666%27/%253E%253Ccircle%20cx=%2780%27%20cy=%2752%27%20r=%278%27%20fill=%27%23333%27/%253E%253Ccircle%20cx=%2780%27%20cy=%2752%27%20r=%275%27%20fill=%27%23666%27/%253E%253Crect%20x=%278%27%20y=%2748%27%20width=%278%27%20height=%276%27%20fill=%27%23%250052a3%27/%253E%253Ccircle%20cx=%2712%27%20cy=%2742%27%20r=%272%27%20fill=%27%23ffff00%27/%253E%253Ccircle%20cx=%2715%27%20cy=%2742%27%20r=%272%27%20fill=%27%23ffff00%27/%253E%253C/g%253E%253C/svg%253E%22,%22sizes%22:%22192x192%22,%22type%22:%22image/svg+xml%22,%22purpose%22:%22any%22%7D,%7B%22src%22:%22data:image/svg+xml,%253Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%20512%20512%27%253E%253Crect%20width=%27512%27%20height=%27512%27%20fill=%27%23%250066cc%27%20rx=%27100%27/%253E%253Cg%20transform=%27translate(130,%20160)%27%253E%253Cpath%20d=%27M%2010%2050%20L%2025%2030%20L%2080%2030%20L%2095%2050%20Z%27%20fill=%27%23ffffff%27%20stroke=%27%23%250052a3%27%20stroke-width=%272%27/%253E%253Cellipse%20cx=%2755%27%20cy=%2728%27%20rx=%2730%27%20ry=%2712%27%20fill=%27%23f0f0f0%27%20stroke=%27%23%250052a3%27%20stroke-width=%271.5%27/%253E%253Cpolygon%20points=%2730,35%2740,32%2745,45%27%20fill=%27%2387CEEB%27%20opacity=%270.7%27/%253E%253Cpolygon%20points=%2770,35%2780,32%2785,45%27%20fill=%27%2387CEEB%27%20opacity=%270.5%27/%253E%253Ccircle%20cx=%2725%27%20cy=%2752%27%20r=%278%27%20fill=%27%23333%27/%253E%253Ccircle%20cx=%2725%27%20cy=%2752%27%20r=%275%27%20fill=%27%23666%27/%253E%253Ccircle%20cx=%2780%27%20cy=%2752%27%20r=%278%27%20fill=%27%23333%27/%253E%253Ccircle%20cx=%2780%27%20cy=%2752%27%20r=%275%27%20fill=%27%23666%27/%253E%253Crect%20x=%278%27%20y=%2748%27%20width=%278%27%20height=%276%27%20fill=%27%23%250052a3%27/%253E%253Ccircle%20cx=%2712%27%20cy=%2742%27%20r=%272%27%20fill=%27%23ffff00%27/%253E%253Ccircle%20cx=%2715%27%20cy=%2742%27%20r=%272%27%20fill=%27%23ffff00%27/%253E%253C/g%253E%253C/svg%253E%22,%22sizes%22:%22512x512%22,%22type%22:%22image/svg+xml%22,%22purpose%22:%22any%22%7D%5D%7D">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%230066cc' rx='40'/%3E%3Cg transform='translate(50, 60)'%3E%3Cpath d='M 10 50 L 25 30 L 80 30 L 95 50 Z' fill='%23ffffff' stroke='%230052a3' stroke-width='2'/%3E%3Cellipse cx='55' cy='28' rx='30' ry='12' fill='%23f0f0f0' stroke='%230052a3' stroke-width='1.5'/%3E%3Cpolygon points='30,35 40,32 45,45' fill='%2387CEEB' opacity='0.7'/%3E%3Cpolygon points='70,35 80,32 85,45' fill='%2387CEEB' opacity='0.5'/%3E%3Ccircle cx='25' cy='52' r='8' fill='%23333'/%3E%3Ccircle cx='25' cy='52' r='5' fill='%23666'/%3E%3Ccircle cx='80' cy='52' r='8' fill='%23333'/%3E%3Ccircle cx='80' cy='52' r='5' fill='%23666'/%3E%3Crect x='8' y='48' width='8' height='6' fill='%230052a3'/%3E%3Ccircle cx='12' cy='42' r='2' fill='%23ffff00'/%3E%3Ccircle cx='15' cy='42' r='2' fill='%23ffff00'/%3E%3C/g%3E%3C/svg%3E">
+    <title>myFord - Serwisowy Notatnik PWA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0066cc;
+            --primary-hover: #0052a3;
+            --silver: #c0c0c0;
+            --dark: #1a1a1a;
+            --light: #f5f5f5;
+            --border: #e0e0e0;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --warning: #f39c12;
+        }
+
+        html, body {
+            height: 100%;
+            width: 100%;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, var(--light) 0%, #eeeeee 100%);
+            color: var(--dark);
+            overflow: hidden;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            padding-top: max(env(safe-area-inset-top), 0px);
+            padding-bottom: max(env(safe-area-inset-bottom), 0px);
+            padding-left: max(env(safe-area-inset-left), 0px);
+            padding-right: max(env(safe-area-inset-right), 0px);
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--dark) 0%, #2a2a2a 100%);
+            color: var(--silver);
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            flex-shrink: 0;
+            z-index: 100;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        .header-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+            color: white;
+            flex-shrink: 0;
+            box-shadow: 0 2px 8px rgba(0, 102, 204, 0.3);
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: row-reverse;
+            min-height: 0;
+            overflow: hidden;
+        }
+
+        .sidebar {
+            width: 80px;
+            background: linear-gradient(135deg, var(--dark) 0%, #2a2a2a 100%);
+            border-left: 2px solid var(--primary);
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            flex-shrink: 0;
+            box-shadow: -2px 0 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .sidebar-header {
+            padding: 16px 8px;
+            text-align: center;
+            border-bottom: 2px solid var(--primary);
+            flex-shrink: 0;
+        }
+
+        .sidebar-header h2 {
+            font-size: 12px;
+            color: var(--silver);
+            margin: 0;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .sidebar-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 12px 8px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .sidebar-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            padding: 12px 8px;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            color: #999;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .sidebar-icon {
+            font-size: 24px;
+            display: block;
+        }
+
+        .sidebar-label {
+            display: block;
+            font-size: 10px;
+        }
+
+        .sidebar-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--primary);
+        }
+
+        .sidebar-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            overflow-x: hidden;
+            -webkit-overflow-scrolling: touch;
+            background: linear-gradient(135deg, var(--light) 0%, #eeeeee 100%);
+            padding: 16px;
+        }
+
+        .tab-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .tab-header h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--dark);
+            margin: 0;
+            flex: 1;
+        }
+
+        .tab-content {
+            display: none;
+            flex: 1;
+            flex-direction: column;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .tab-content.active {
+            display: flex !important;
+        }
+
+        .form-section {
+            background: white;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid var(--primary);
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group:last-child {
+            margin-bottom: 0;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--dark);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="date"],
+        input[type="time"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select,
+        input[type="file"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            background: #fafafa;
+        }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        input[type="date"]:focus,
+        input[type="time"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+            font-family: inherit;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, #0052a3 100%);
+            color: white;
+            box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 102, 204, 0.4);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--dark);
+            border: 2px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: #fafafa;
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .entry-item {
+            background: white;
+            border-radius: 10px;
+            padding: 14px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .entry-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            color: var(--dark);
+            font-size: 15px;
+        }
+
+        .entry-date {
+            font-size: 12px;
+            color: #999;
+            white-space: nowrap;
+        }
+
+        .entry-note {
+            font-size: 13px;
+            color: #777;
+            line-height: 1.4;
+            word-break: break-word;
+        }
+
+        .btn-icon {
+            padding: 8px;
+            background: transparent;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+        }
+
+        .btn-icon:hover {
+            background: #f5f5f5;
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            text-align: center;
+            color: #999;
+        }
+
+        .empty-icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+            opacity: 0.5;
+        }
+
+        .empty-text {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .notification {
+            position: fixed;
+            top: 70px;
+            right: 16px;
+            background: var(--success);
+            color: white;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            animation: slideIn 0.3s ease;
+            z-index: 2000;
+            max-width: 300px;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .collapsible-form {
+            border-top: 2px solid var(--border);
+            padding-top: 14px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .collapsible-form.expanded {
+            max-height: 1000px;
+        }
+
+        .collapsible-section {
+            background: white;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid var(--primary);
+        }
+
+        .collapsible-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            user-select: none;
+            font-weight: 600;
+            font-size: 16px;
+            color: var(--dark);
+            padding: 0;
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+        }
+
+        .collapsible-header:hover {
+            color: var(--primary);
+        }
+
+        .collapsible-icon {
+            font-size: 20px;
+            transition: transform 0.3s ease;
+            margin-left: 12px;
+        }
+
+        .collapsible-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            margin-top: 0;
+        }
+
+        .collapsible-content.expanded {
+            max-height: 2000px;
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 2px solid var(--border);
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 20px;
+            }
+
+            .btn {
+                padding: 10px;
+                font-size: 13px;
+            }
+
+            .entry-item {
+                flex-direction: column;
+            }
+        }
+
+        .tab-content::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .tab-content::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .tab-content::-webkit-scrollbar-thumb {
+            background: #ddd;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-icon">🚗</div>
+        <h1>myFord</h1>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>Menu</h2>
+            </div>
+            <div class="sidebar-menu">
+                <button class="sidebar-btn active" data-tab="dane" onclick="switchTab('dane')">
+                    <span class="sidebar-icon">🚗</span>
+                    <span class="sidebar-label">Dane</span>
+                </button>
+                <button class="sidebar-btn" data-tab="serwis" onclick="switchTab('serwis')">
+                    <span class="sidebar-icon">🔧</span>
+                    <span class="sidebar-label">Serwis</span>
+                </button>
+                <button class="sidebar-btn" data-tab="notatnik" onclick="switchTab('notatnik')">
+                    <span class="sidebar-icon">📝</span>
+                    <span class="sidebar-label">Notatnik</span>
+                </button>
+                <button class="sidebar-btn" data-tab="galeria" onclick="switchTab('galeria')">
+                    <span class="sidebar-icon">🖼️</span>
+                    <span class="sidebar-label">Galeria</span>
+                </button>
+                <button class="sidebar-btn" data-tab="kontakt" onclick="switchTab('kontakt')">
+                    <span class="sidebar-icon">📞</span>
+                    <span class="sidebar-label">Kontakt</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="content">
+            <div id="dane" class="tab-content active">
+                <div class="tab-header">
+                    <h2>🚗 Dane pojazdu</h2>
+                </div>
+                <div class="form-section">
+                    <button class="btn btn-primary" style="width: 100%; margin-bottom: 0;" onclick="toggleDaneForm()">➕ Nowy wpis</button>
+                    <div id="daneFormContainer" class="collapsible-form">
+                        <input type="hidden" id="daneEditIdx">
+                        <div class="form-group">
+                            <label>Nazwa wpisu</label>
+                            <input type="text" id="daneWpisNazwa" placeholder="Np: Rozmiar kół, Hak holowniczy">
+                        </div>
+                        <div class="form-group">
+                            <label>Opis</label>
+                            <textarea id="daneWpisOpis" placeholder="Szczegóły dotyczące wpisu..."></textarea>
+                        </div>
+                        <div class="button-group">
+                            <button class="btn btn-primary" id="daneSaveBtn" onclick="addDaneEntry()">💾 Zapisz</button>
+                            <button class="btn btn-secondary" onclick="clearDaneForm()">Wyczyść</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="daneEntriesList"></div>
+                <div class="collapsible-section">
+                    <button class="collapsible-header" onclick="toggleCollapsible(event, 'vehicleDataContent')">
+                        📋 Dane samochodu
+                        <span class="collapsible-icon">▼</span>
+                    </button>
+                    <div id="vehicleDataContent" class="collapsible-content expanded">
+                        <div class="form-group">
+                            <label>Marka</label>
+                            <input type="text" id="vehicleMarka" placeholder="Np: Ford" onchange="saveVehicleData()">
+                        </div>
+                        <div class="form-group">
+                            <label>Model</label>
+                            <input type="text" id="vehicleModel" placeholder="Np: Focus MK2" onchange="saveVehicleData()">
+                        </div>
+                        <div class="form-group">
+                            <label>Numer tablicy rej.</label>
+                            <input type="text" id="vehiclePlate" placeholder="Np: WL12ABC" onchange="saveVehicleData()">
+                        </div>
+                        <div class="form-group">
+                            <label>Numer VIN</label>
+                            <input type="text" id="vehicleVIN" placeholder="Numer identyfikacyjny pojazdu" onchange="saveVehicleData()">
+                        </div>
+                        <div class="form-group">
+                            <label>Rozmiar kół</label>
+                            <input type="text" id="vehicleTires" placeholder="Np: 185/65R15" onchange="saveVehicleData()">
+                        </div>
+                        <div class="form-group">
+                            <label>Pojemność silnika (ccm)</label>
+                            <input type="number" id="vehicleEngine" placeholder="Np: 1596" min="0" step="1" onchange="saveVehicleData()">
+                        </div>
+                    </div>
+                </div>
+                <div class="collapsible-section">
+                    <button class="collapsible-header" onclick="toggleCollapsible(event, 'importantDatesContent')">
+                        📅 Ważne daty
+                        <span class="collapsible-icon">▼</span>
+                    </button>
+                    <div id="importantDatesContent" class="collapsible-content expanded">
+                        <div id="remindersAlert"></div>
+                        <div class="form-group">
+                            <label>Koniec przeglądu</label>
+                            <input type="date" id="daneInspectionDate" onchange="saveCriticalDates()">
+                        </div>
+                        <div class="form-group">
+                            <label>Koniec ubezpieczenia (OC/AC)</label>
+                            <input type="date" id="daneInsuranceDate" onchange="saveCriticalDates()">
+                        </div>
+                        <div class="form-group">
+                            <label>Wymiana oleju</label>
+                            <div style="display: flex; gap: 8px;">
+                                <input type="date" id="daneOilDate" style="flex: 1;" onchange="saveCriticalDates()">
+                                <input type="number" id="daneOilKm" placeholder="km" min="0" step="100" style="flex: 1;" onchange="saveCriticalDates()">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="serwis" class="tab-content">
+                <div class="tab-header">
+                    <h2>🔧 Serwis</h2>
+                </div>
+                <div class="form-section">
+                    <button class="btn btn-primary" style="width: 100%;" onclick="toggleSerwisForm()">➕ Nowy wpis</button>
+                    <div id="serwisFormContainer" class="collapsible-form">
+                        <input type="hidden" id="serwisEditIdx">
+                        <div class="form-group">
+                            <label>Data</label>
+                            <input type="date" id="serwisDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Opis</label>
+                            <textarea id="serwisOpis" placeholder="Co zostało zrobione..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Koszt (PLN)</label>
+                            <input type="number" id="serwisKoszt" placeholder="0.00" step="0.01" min="0">
+                        </div>
+                        <div class="button-group">
+                            <button class="btn btn-primary" id="serwisSaveBtn" onclick="addSerwisEntry()">💾 Zapisz</button>
+                            <button class="btn btn-secondary" onclick="clearSerwisForm()">Wyczyść</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="serwisHistory"></div>
+            </div>
+
+            <div id="notatnik" class="tab-content">
+                <div class="tab-header">
+                    <h2>📝 Notatnik</h2>
+                </div>
+                <div class="search-box" style="margin-bottom: 16px;">
+                    <input type="text" id="notatnikSearch" placeholder="🔍 Szukaj notatek..." onkeyup="filterNotes()">
+                </div>
+                <div class="form-section">
+                    <button class="btn btn-primary" style="width: 100%;" onclick="toggleNotaForm()">➕ Nowa notatka</button>
+                    <div id="notaFormContainer" class="collapsible-form">
+                        <input type="hidden" id="notaEditIdx">
+                        <div class="form-group">
+                            <label>Tytuł</label>
+                            <input type="text" id="notatkaNazwa" placeholder="Tytuł notatki">
+                        </div>
+                        <div class="form-group">
+                            <label>Zawartość</label>
+                            <textarea id="notatkaOpis" placeholder="Wpisz notatkę..."></textarea>
+                        </div>
+                        <div class="button-group">
+                            <button class="btn btn-primary" id="notaSubmitBtn" onclick="addNota()">💾 Zapisz</button>
+                            <button class="btn btn-secondary" onclick="clearNotaForm()">Wyczyść</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="notatkiList"></div>
+            </div>
+
+            <div id="galeria" class="tab-content">
+                <div class="tab-header">
+                    <h2>🖼️ Galeria</h2>
+                </div>
+                <div class="form-section">
+                    <button class="btn btn-primary" style="width: 100%;" onclick="toggleGaleriaForm()">➕ Dodaj zdjęcie</button>
+                    <div id="galeriaFormContainer" class="collapsible-form">
+                        <input type="file" id="galeriaFileInput" accept="image/*" style="display: none;">
+                        <div class="button-group">
+                            <button class="btn btn-secondary" onclick="selectPhoto()">📂 Galeria</button>
+                            <button class="btn btn-secondary" onclick="openCamera()">📷 Aparat</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="galeriaList"></div>
+            </div>
+
+            <div id="kontakt" class="tab-content">
+                <div class="tab-header">
+                    <h2>📞 Kontakt</h2>
+                </div>
+                <div class="form-section">
+                    <button class="btn btn-primary" style="width: 100%;" onclick="toggleKontaktForm()">➕ Nowy kontakt</button>
+                    <div id="kontaktFormContainer" class="collapsible-form">
+                        <input type="hidden" id="kontaktEditIdx">
+                        <div class="form-group">
+                            <label>Nazwa</label>
+                            <input type="text" id="kontaktNazwa" placeholder="Np: Mechanik Jan">
+                        </div>
+                        <div class="form-group">
+                            <label>Numer telefonu</label>
+                            <input type="tel" id="kontaktNumer" placeholder="+48 123 456 789">
+                        </div>
+                        <div class="button-group">
+                            <button class="btn btn-primary" id="kontaktSaveBtn" onclick="addKontakt()">💾 Zapisz</button>
+                            <button class="btn btn-secondary" onclick="clearKontaktForm()">Wyczyść</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="kontaktList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const STORAGE_KEYS = {
+            daneEntries: 'myFord_daneEntries',
+            serwis: 'myFord_serwis',
+            kontakty: 'myFord_kontakty',
+            notatki: 'myFord_notatki',
+            galeria: 'myFord_galeria',
+            criticalDates: 'myFord_criticalDates',
+            vehicleData: 'myFord_vehicleData'
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            loadVehicleData();
+            loadCriticalDates();
+            renderDaneEntries();
+            renderSerwisHistory();
+            renderNotatki();
+            renderGaleria();
+            renderAllKontakty();
+            setTodayDate();
+            if('serviceWorker' in navigator){navigator.serviceWorker.register('data:application/javascript,const CACHE_NAME="myFord-PWA";const urlsToCache=["./"];self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE_NAME).then(c=>c.addAll(urlsToCache)).then(()=>self.skipWaiting()))});self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(names=>Promise.all(names.map(n=>{if(n!==CACHE_NAME)return caches.delete(n)}))).then(()=>self.clients.claim()))});self.addEventListener("fetch",e=>{e.respondWith(caches.match(e.request).then(response=>response||fetch(e.request).then(response=>{if(!response||response.status!==200||response.type!=="basic")return response;const responseToCache=response.clone();caches.open(CACHE_NAME).then(cache=>cache.put(e.request,responseToCache));return response})).catch(()=>new Response("Offline",{status:503})))});').catch(err=>console.log('SW failed'));}
+        });
+
+        function switchTab(tabName) {
+            document.querySelectorAll('.sidebar-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+
+        function saveVehicleData() {
+            const vehicleData = {
+                marka: document.getElementById('vehicleMarka').value,
+                model: document.getElementById('vehicleModel').value,
+                plate: document.getElementById('vehiclePlate').value,
+                vin: document.getElementById('vehicleVIN').value,
+                tires: document.getElementById('vehicleTires').value,
+                engine: document.getElementById('vehicleEngine').value
+            };
+            localStorage.setItem(STORAGE_KEYS.vehicleData, JSON.stringify(vehicleData));
+            showNotification('Dane pojazdu zapisane!');
+        }
+
+        function loadVehicleData() {
+            const vehicleData = JSON.parse(localStorage.getItem(STORAGE_KEYS.vehicleData) || '{}');
+            if (vehicleData.marka) document.getElementById('vehicleMarka').value = vehicleData.marka;
+            if (vehicleData.model) document.getElementById('vehicleModel').value = vehicleData.model;
+            if (vehicleData.plate) document.getElementById('vehiclePlate').value = vehicleData.plate;
+            if (vehicleData.vin) document.getElementById('vehicleVIN').value = vehicleData.vin;
+            if (vehicleData.tires) document.getElementById('vehicleTires').value = vehicleData.tires;
+            if (vehicleData.engine) document.getElementById('vehicleEngine').value = vehicleData.engine;
+        }
+
+        function saveCriticalDates() {
+            const dates = {
+                inspection: document.getElementById('daneInspectionDate').value,
+                insurance: document.getElementById('daneInsuranceDate').value,
+                oilDate: document.getElementById('daneOilDate').value,
+                oilKm: document.getElementById('daneOilKm').value
+            };
+            localStorage.setItem(STORAGE_KEYS.criticalDates, JSON.stringify(dates));
+            checkReminders();
+            showNotification('Daty zapisane!');
+        }
+
+        function loadCriticalDates() {
+            const dates = JSON.parse(localStorage.getItem(STORAGE_KEYS.criticalDates) || '{}');
+            if (dates.inspection) document.getElementById('daneInspectionDate').value = dates.inspection;
+            if (dates.insurance) document.getElementById('daneInsuranceDate').value = dates.insurance;
+            if (dates.oilDate) document.getElementById('daneOilDate').value = dates.oilDate;
+            if (dates.oilKm) document.getElementById('daneOilKm').value = dates.oilKm;
+            checkReminders();
+        }
+
+        function checkReminders() {
+            const dates = JSON.parse(localStorage.getItem(STORAGE_KEYS.criticalDates) || '{}');
+            const reminders = [];
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            if (dates.inspection) {
+                const inspDate = new Date(dates.inspection);
+                const daysLeft = Math.ceil((inspDate - today) / (1000 * 60 * 60 * 24));
+                if (daysLeft <= 3 && daysLeft > 0) reminders.push(`⚠️ Przegląd kończy się za ${daysLeft} dni`);
+                else if (daysLeft <= 0) reminders.push(`🚨 Przegląd już wygasł!`);
+            }
+            if (dates.insurance) {
+                const insDate = new Date(dates.insurance);
+                const daysLeft = Math.ceil((insDate - today) / (1000 * 60 * 60 * 24));
+                if (daysLeft <= 3 && daysLeft > 0) reminders.push(`⚠️ Ubezpieczenie (OC/AC) kończy się za ${daysLeft} dni`);
+                else if (daysLeft <= 0) reminders.push(`🚨 Ubezpieczenie (OC/AC) już wygasło!`);
+            }
+            if (dates.oilDate) {
+                const oilDate = new Date(dates.oilDate);
+                const daysLeft = Math.ceil((oilDate - today) / (1000 * 60 * 60 * 24));
+                if (daysLeft <= 3 && daysLeft > 0) reminders.push(`⚠️ Wymiana oleju za ${daysLeft} dni`);
+                else if (daysLeft <= 0) reminders.push(`🚨 Wymiana oleju przeterminowana!`);
+            }
+            const container = document.getElementById('remindersAlert');
+            if (reminders.length > 0) {
+                container.innerHTML = reminders.map(r => `<div style="background: ${r.includes('🚨') ? '#f8d7da' : '#fff3cd'}; border-left: 4px solid ${r.includes('🚨') ? '#e74c3c' : '#f39c12'}; padding: 12px; border-radius: 6px; margin-bottom: 12px; color: #333; font-weight: 600;">${r}</div>`).join('');
+            } else {
+                container.innerHTML = '';
+            }
+        }
+
+        function toggleSerwisForm() { document.getElementById('serwisFormContainer').classList.toggle('expanded'); }
+        function setTodayDate() { const today = new Date().toISOString().split('T')[0]; if (document.getElementById('serwisDate')) document.getElementById('serwisDate').value = today; }
+        function toggleDaneForm() { document.getElementById('daneFormContainer').classList.toggle('expanded'); }
+        function addDaneEntry() {
+            const nazwa = document.getElementById('daneWpisNazwa').value.trim();
+            const opis = document.getElementById('daneWpisOpis').value.trim();
+            if (!nazwa) { alert('Wpisz nazwę wpisu'); return; }
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.daneEntries) || '[]');
+            const editIdx = document.getElementById('daneEditIdx').value;
+            if (editIdx !== '') {
+                entries[parseInt(editIdx)] = { id: entries[parseInt(editIdx)].id, nazwa, opis };
+                showNotification('Wpis zaktualizowany!');
+            } else {
+                const entry = { id: Date.now(), nazwa, opis };
+                entries.push(entry);
+                showNotification('Wpis dodany!');
+            }
+            localStorage.setItem(STORAGE_KEYS.daneEntries, JSON.stringify(entries));
+            clearDaneForm();
+            renderDaneEntries();
+        }
+        function clearDaneForm() {
+            document.getElementById('daneEditIdx').value = '';
+            document.getElementById('daneWpisNazwa').value = '';
+            document.getElementById('daneWpisOpis').value = '';
+            document.getElementById('daneFormContainer').classList.remove('expanded');
+            document.getElementById('daneSaveBtn').textContent = '💾 Zapisz';
+        }
+        function editDaneEntry(idx) {
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.daneEntries) || '[]');
+            const e = entries[idx];
+            document.getElementById('daneWpisNazwa').value = e.nazwa;
+            document.getElementById('daneWpisOpis').value = e.opis;
+            document.getElementById('daneEditIdx').value = idx;
+            document.getElementById('daneSaveBtn').textContent = '✏️ Edytuj';
+            document.getElementById('daneFormContainer').classList.add('expanded');
+        }
+        function deleteDaneEntry(idx) {
+            if (!confirm('Usunąć wpis?')) return;
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.daneEntries) || '[]');
+            entries.splice(idx, 1);
+            localStorage.setItem(STORAGE_KEYS.daneEntries, JSON.stringify(entries));
+            renderDaneEntries();
+            showNotification('Usunięto!');
+        }
+        function renderDaneEntries() {
+            const entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.daneEntries) || '[]');
+            const container = document.getElementById('daneEntriesList');
+            if (entries.length === 0) { container.innerHTML = ''; return; }
+            container.innerHTML = `<div class="collapsible-section"><button class="collapsible-header" onclick="toggleCollapsible(event, 'myInfoContent')">📝 Informacje<span class="collapsible-icon">▼</span></button><div id="myInfoContent" class="collapsible-content expanded">${entries.map((e, idx) => `<div class="entry-item"><div class="entry-content"><div class="entry-title">${e.nazwa}</div><div class="entry-note">${e.opis}</div></div><div style="display: flex; gap: 6px;"><button class="btn-icon" onclick="editDaneEntry(${idx})" style="padding: 4px; width: 32px; height: 32px; font-size: 14px;">✏️</button><button class="btn-icon" onclick="deleteDaneEntry(${idx})" style="padding: 4px; width: 32px; height: 32px; font-size: 14px;">🗑️</button></div></div>`).join('')}</div></div>`;
+        }
+        function addSerwisEntry() {
+            const date = document.getElementById('serwisDate').value;
+            const opis = document.getElementById('serwisOpis').value.trim();
+            const koszt = document.getElementById('serwisKoszt').value || 0;
+            if (!date || !opis) { alert('Wpisz datę i opis'); return; }
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.serwis) || '[]');
+            const editIdx = document.getElementById('serwisEditIdx').value;
+            if (editIdx !== '') {
+                entries[parseInt(editIdx)] = { id: entries[parseInt(editIdx)].id, date, opis, koszt: parseFloat(koszt) };
+                showNotification('Wpis serwisowy zaktualizowany!');
+            } else {
+                const entry = { id: Date.now(), date, opis, koszt: parseFloat(koszt) };
+                entries.push(entry);
+                showNotification('Wpis serwisowy dodany!');
+            }
+            localStorage.setItem(STORAGE_KEYS.serwis, JSON.stringify(entries));
+            clearSerwisForm();
+            renderSerwisHistory();
+        }
+        function clearSerwisForm() {
+            document.getElementById('serwisEditIdx').value = '';
+            document.getElementById('serwisDate').value = '';
+            document.getElementById('serwisOpis').value = '';
+            document.getElementById('serwisKoszt').value = '';
+            document.getElementById('serwisFormContainer').classList.remove('expanded');
+            document.getElementById('serwisSaveBtn').textContent = '💾 Zapisz';
+            setTodayDate();
+        }
+        function renderSerwisHistory() {
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.serwis) || '[]');
+            entries.sort((a, b) => new Date(b.date) - new Date(a.date));
+            const container = document.getElementById('serwisHistory');
+            if (entries.length === 0) { container.innerHTML = '<div class="empty-state"><div class="empty-icon">📝</div><div class="empty-text">Brak wpisów</div></div>'; return; }
+            const totalCost = entries.reduce((sum, e) => sum + e.koszt, 0);
+            container.innerHTML = `<div class="entry-item" style="border-left-color: var(--warning);"><div><strong>Razem:</strong> ${totalCost.toFixed(2)} PLN</div></div>${entries.map((e, idx) => `<div class="entry-item"><div class="entry-content"><div class="entry-title">${e.opis}</div><div class="entry-date">${new Date(e.date).toLocaleDateString('pl-PL')}</div>${e.koszt > 0 ? `<div style="margin-top: 4px; color: var(--primary); font-weight: 600;">${e.koszt.toFixed(2)} PLN</div>` : ''}</div><div style="display: flex; gap: 6px;"><button class="btn-icon" onclick="editSerwisEntry(${idx})" style="padding: 4px; width: 32px; height: 32px; font-size: 14px;">✏️</button><button class="btn-icon" onclick="deleteSerwisEntry(${idx})">🗑️</button></div></div>`).join('')}`;
+        }
+        function deleteSerwisEntry(idx) {
+            if (!confirm('Usunąć wpis?')) return;
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.serwis) || '[]');
+            entries.sort((a, b) => new Date(b.date) - new Date(a.date));
+            entries.splice(idx, 1);
+            localStorage.setItem(STORAGE_KEYS.serwis, JSON.stringify(entries));
+            renderSerwisHistory();
+            showNotification('Usunięto!');
+        }
+
+        function editSerwisEntry(idx) {
+            let entries = JSON.parse(localStorage.getItem(STORAGE_KEYS.serwis) || '[]');
+            entries.sort((a, b) => new Date(b.date) - new Date(a.date));
+            const e = entries[idx];
+            document.getElementById('serwisDate').value = e.date;
+            document.getElementById('serwisOpis').value = e.opis;
+            document.getElementById('serwisKoszt').value = e.koszt;
+            document.getElementById('serwisEditIdx').value = idx;
+            document.getElementById('serwisSaveBtn').textContent = '✏️ Edytuj';
+            document.getElementById('serwisFormContainer').classList.add('expanded');
+        }
+        function toggleKontaktForm() { document.getElementById('kontaktFormContainer').classList.toggle('expanded'); }
+        function addKontakt() {
+            const nazwa = document.getElementById('kontaktNazwa').value.trim();
+            const numer = document.getElementById('kontaktNumer').value.trim();
+            if (!nazwa || !numer) { alert('Wpisz nazwę i numer'); return; }
+            let kontakty = JSON.parse(localStorage.getItem(STORAGE_KEYS.kontakty) || '[]');
+            const editIdx = document.getElementById('kontaktEditIdx').value;
+            if (editIdx !== '') {
+                kontakty[parseInt(editIdx)] = { id: kontakty[parseInt(editIdx)].id, nazwa, numer };
+                showNotification('Kontakt zaktualizowany!');
+            } else {
+                const kontakt = { id: Date.now(), nazwa, numer };
+                kontakty.push(kontakt);
+                showNotification('Kontakt dodany!');
+            }
+            localStorage.setItem(STORAGE_KEYS.kontakty, JSON.stringify(kontakty));
+            clearKontaktForm();
+            renderAllKontakty();
+        }
+        function clearKontaktForm() {
+            document.getElementById('kontaktEditIdx').value = '';
+            document.getElementById('kontaktNazwa').value = '';
+            document.getElementById('kontaktNumer').value = '';
+            document.getElementById('kontaktFormContainer').classList.remove('expanded');
+            document.getElementById('kontaktSaveBtn').textContent = '💾 Zapisz';
+        }
+        function editKontaktyEntry(idx) {
+            let kontakty = JSON.parse(localStorage.getItem(STORAGE_KEYS.kontakty) || '[]');
+            const k = kontakty[idx];
+            document.getElementById('kontaktNazwa').value = k.nazwa;
+            document.getElementById('kontaktNumer').value = k.numer;
+            document.getElementById('kontaktEditIdx').value = idx;
+            document.getElementById('kontaktSaveBtn').textContent = '✏️ Edytuj';
+            document.getElementById('kontaktFormContainer').classList.add('expanded');
+        }
+        function toggleNotaForm() { document.getElementById('notaFormContainer').classList.toggle('expanded'); }
+        function addNota() {
+            const nazwa = document.getElementById('notatkaNazwa').value.trim();
+            const opis = document.getElementById('notatkaOpis').value.trim();
+            if (!nazwa && !opis) { alert('Wpisz coś'); return; }
+            let notatki = JSON.parse(localStorage.getItem(STORAGE_KEYS.notatki) || '[]');
+            const editIdx = document.getElementById('notaEditIdx').value;
+            if (editIdx !== '') {
+                notatki[parseInt(editIdx)] = { id: notatki[parseInt(editIdx)].id, nazwa: nazwa || '(bez tytułu)', opis: opis || '(pusta)', date: notatki[parseInt(editIdx)].date };
+                showNotification('Notatka zaktualizowana!');
+            } else {
+                const nota = { id: Date.now(), nazwa: nazwa || '(bez tytułu)', opis: opis || '(pusta)', date: new Date().toLocaleString('pl-PL') };
+                notatki.push(nota);
+                showNotification('Notatka dodana!');
+            }
+            localStorage.setItem(STORAGE_KEYS.notatki, JSON.stringify(notatki));
+            clearNotaForm();
+            renderNotatki();
+        }
+        function clearNotaForm() {
+            document.getElementById('notaEditIdx').value = '';
+            document.getElementById('notatkaNazwa').value = '';
+            document.getElementById('notatkaOpis').value = '';
+            document.getElementById('notaFormContainer').classList.remove('expanded');
+            document.getElementById('notaSubmitBtn').textContent = '💾 Zapisz';
+        }
+        function editNotaEntry(idx) {
+            let notatki = JSON.parse(localStorage.getItem(STORAGE_KEYS.notatki) || '[]');
+            notatki.sort((a, b) => b.id - a.id);
+            const n = notatki[idx];
+            document.getElementById('notatkaNazwa').value = n.nazwa;
+            document.getElementById('notatkaOpis').value = n.opis;
+            document.getElementById('notaEditIdx').value = idx;
+            document.getElementById('notaSubmitBtn').textContent = '✏️ Edytuj';
+            document.getElementById('notaFormContainer').classList.add('expanded');
+        }
+        function filterNotes() {
+            const query = document.getElementById('notatnikSearch').value.toLowerCase();
+            document.querySelectorAll('[data-nota-id]').forEach(item => {
+                item.style.display = item.textContent.toLowerCase().includes(query) ? 'block' : 'none';
+            });
+        }
+        function renderNotatki() {
+            let notatki = JSON.parse(localStorage.getItem(STORAGE_KEYS.notatki) || '[]');
+            notatki.sort((a, b) => b.id - a.id);
+            const container = document.getElementById('notatkiList');
+            if (notatki.length === 0) { container.innerHTML = '<div class="empty-state"><div class="empty-icon">📔</div><div class="empty-text">Brak notatek</div></div>'; return; }
+            container.innerHTML = notatki.map((n, idx) => `<div class="entry-item" data-nota-id="${n.id}"><div class="entry-content"><div class="entry-title">${n.nazwa}</div><div style="font-size: 12px; color: #999; margin-bottom: 8px;">${n.date}</div><div class="entry-note">${n.opis}</div></div><div style="display: flex; gap: 6px;"><button class="btn-icon" onclick="editNotaEntry(${idx})" style="padding: 4px; width: 32px; height: 32px; font-size: 14px;">✏️</button><button class="btn-icon" onclick="deleteNotaEntry(${idx})" style="padding: 4px; width: 32px; height: 32px; font-size: 14px;">🗑️</button></div></div>`).join('');
+        }
+        function deleteNotaEntry(idx) {
+            if (!confirm('Usunąć notatkę?')) return;
+            let notatki = JSON.parse(localStorage.getItem(STORAGE_KEYS.notatki) || '[]');
+            notatki.splice(idx, 1);
+            localStorage.setItem(STORAGE_KEYS.notatki, JSON.stringify(notatki));
+            renderNotatki();
+            showNotification('Usunięto!');
+        }
+        function toggleGaleriaForm() { document.getElementById('galeriaFormContainer').classList.toggle('expanded'); }
+        function selectPhoto() { const input = document.getElementById('galeriaFileInput'); input.removeAttribute('capture'); input.click(); }
+        function openCamera() { const input = document.getElementById('galeriaFileInput'); input.setAttribute('capture', 'environment'); input.click(); }
+        document.getElementById('galeriaFileInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                const photo = { id: Date.now(), data: event.target.result, date: new Date().toLocaleString('pl-PL') };
+                let galeria = JSON.parse(localStorage.getItem(STORAGE_KEYS.galeria) || '[]');
+                galeria.push(photo);
+                localStorage.setItem(STORAGE_KEYS.galeria, JSON.stringify(galeria));
+                document.getElementById('galeriaFileInput').value = '';
+                document.getElementById('galeriaFormContainer').classList.remove('expanded');
+                renderGaleria();
+                showNotification('Zdjęcie dodane!');
+            };
+            reader.readAsDataURL(file);
+        });
+        function renderGaleria() {
+            let galeria = JSON.parse(localStorage.getItem(STORAGE_KEYS.galeria) || '[]');
+            const container = document.getElementById('galeriaList');
+            if (galeria.length === 0) { container.innerHTML = '<div class="empty-state"><div class="empty-icon">🖼️</div><div class="empty-text">Brak zdjęć</div></div>'; return; }
+            container.innerHTML = `<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; padding: 16px; background: white; border-radius: 12px; margin-bottom: 16px;">${galeria.map(p => `<div style="position: relative; cursor: pointer; border-radius: 8px; overflow: hidden;" onclick="viewPhoto('${p.data}')"><img src="${p.data}" style="width: 100%; height: 150px; object-fit: cover;"><button style="position: absolute; top: 4px; right: 4px; background: rgba(231, 76, 60, 0.9); width: 32px; height: 32px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px;" onclick="event.stopPropagation(); deletePhoto(${p.id})">🗑️</button></div>`).join('')}</div>`;
+        }
+        function deletePhoto(id) {
+            if (!confirm('Usunąć zdjęcie?')) return;
+            let galeria = JSON.parse(localStorage.getItem(STORAGE_KEYS.galeria) || '[]');
+            galeria = galeria.filter(p => p.id !== id);
+            localStorage.setItem(STORAGE_KEYS.galeria, JSON.stringify(galeria));
+            renderGaleria();
+            showNotification('Usunięto!');
+        }
+        function viewPhoto(data) {
+            const modal = document.createElement('div');
+            modal.style.cssText = 'position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.95); display: flex; align-items: center; justify-content: center; z-index: 2000;';
+            modal.innerHTML = `<div style="position: relative;"><img src="${data}" style="max-width: 90vw; max-height: 90vh; object-fit: contain;"><button style="position: absolute; top: 10px; right: 10px; padding: 8px 12px; background: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: 700;" onclick="this.parentElement.parentElement.remove()">✕</button></div>`;
+            document.body.appendChild(modal);
+        }
+        function renderAllKontakty() {
+            let kontakty = JSON.parse(localStorage.getItem(STORAGE_KEYS.kontakty) || '[]');
+            const container = document.getElementById('kontaktList');
+            if (kontakty.length === 0) { container.innerHTML = '<div class="empty-state"><div class="empty-icon">📞</div><div class="empty-text">Brak kontaktów</div></div>'; return; }
+            container.innerHTML = kontakty.map((k, idx) => `<div class="entry-item"><div class="entry-content"><div class="entry-title">${k.nazwa}</div><div style="color: var(--primary); font-weight: 600; cursor: pointer;" onclick="callNumber('${k.numer}')">📞 ${k.numer}</div></div><div style="display: flex; gap: 6px;"><button class="btn-icon" onclick="editKontaktyEntry(${idx})" style="padding: 4px; width: 32px; height: 32px; font-size: 14px;">✏️</button><button class="btn-icon" onclick="deleteKontaktyEntry(${idx})">🗑️</button></div></div>`).join('');
+        }
+        function deleteKontaktyEntry(idx) {
+            if (!confirm('Usunąć kontakt?')) return;
+            let kontakty = JSON.parse(localStorage.getItem(STORAGE_KEYS.kontakty) || '[]');
+            kontakty.splice(idx, 1);
+            localStorage.setItem(STORAGE_KEYS.kontakty, JSON.stringify(kontakty));
+            renderAllKontakty();
+            showNotification('Usunięto!');
+        }
+        function callNumber(number) { window.location.href = `tel:${number}`; }
+        function toggleCollapsible(event, contentId) {
+            event.preventDefault();
+            const content = document.getElementById(contentId);
+            const header = event.currentTarget;
+            const icon = header.querySelector('.collapsible-icon');
+            content.classList.toggle('expanded');
+            icon.style.transform = content.classList.contains('expanded') ? 'rotate(0deg)' : 'rotate(-90deg)';
+        }
+        function showNotification(message) {
+            const notif = document.createElement('div');
+            notif.className = 'notification';
+            notif.textContent = message;
+            document.body.appendChild(notif);
+            setTimeout(() => notif.remove(), 3000);
+        }
+    </script>
+</body>
+</html>
